@@ -1,0 +1,36 @@
+.article-card {
+  /* Inherits from .card in App.css */
+}
+
+.session-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.session-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--color-accent-primary);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.session-card:hover::after {
+  opacity: 1;
+}
+
+.session-meta {
+  border-top: none;
+  padding-top: 0;
+  font-size: 0.8rem;
+}
+
+.featured-article .featured-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}

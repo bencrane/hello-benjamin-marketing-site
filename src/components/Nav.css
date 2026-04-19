@@ -1,0 +1,61 @@
+.nav-header {
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: var(--color-bg-primary);
+  border-bottom: 2px solid var(--color-text-primary); /* Bold thick border like newspaper head */
+  height: var(--nav-height);
+  display: flex;
+  align-items: center;
+}
+
+.nav-brand a {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  color: var(--color-text-primary);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.nav-brand span {
+  color: var(--color-accent-primary);
+}
+
+.nav-links {
+  display: flex;
+  gap: var(--spacing-xl);
+  align-items: center;
+}
+
+.nav-link {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-primary);
+  transition: color var(--transition-fast);
+}
+
+.nav-link:hover {
+  color: var(--color-puck-red);
+}
+
+.nav-link.subscribe {
+  color: var(--color-text-inverse);
+  background-color: var(--color-puck-red);
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+}
+
+.nav-link.subscribe:hover {
+  background-color: #a00;
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none; /* simple mobile fallback for now */
+  }
+}

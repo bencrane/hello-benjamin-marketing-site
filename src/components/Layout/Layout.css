@@ -1,0 +1,94 @@
+/* Layout Components CSS */
+
+/* Container */
+.oex-container {
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--container-padding);
+  padding-right: var(--container-padding);
+}
+
+/* Sections */
+.oex-section {
+  padding-top: var(--spacing-section);
+  padding-bottom: var(--spacing-section);
+}
+
+.oex-section--dark {
+  background-color: var(--color-bg-dark);
+  color: var(--color-bg-primary);
+}
+
+.oex-section--dark .heading-lg,
+.oex-section--dark .heading-md,
+.oex-section--dark .heading-sm {
+  color: var(--color-bg-primary);
+}
+
+.oex-section--dark .body-lg,
+.oex-section--dark .body-md,
+.oex-section--dark .body-sm {
+  color: rgba(253, 252, 250, 0.7); /* Slightly muted off-white */
+}
+
+/* Grids */
+.oex-grid {
+  display: grid;
+}
+
+.oex-grid--gap-md { gap: var(--spacing-md); }
+.oex-grid--gap-lg { gap: var(--spacing-lg); }
+.oex-grid--gap-xl { gap: var(--spacing-xl); }
+
+.oex-grid--cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+.oex-grid--cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.oex-grid--cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.oex-grid--cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+@media (max-width: 1024px) {
+  .oex-grid--cols-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .oex-grid--cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 768px) {
+  .oex-section {
+    padding-top: var(--spacing-3xl);
+    padding-bottom: var(--spacing-3xl);
+  }
+  .oex-grid--cols-2,
+  .oex-grid--cols-3,
+  .oex-grid--cols-4 { 
+    grid-template-columns: repeat(1, minmax(0, 1fr)); 
+  }
+}
+
+/* Flex Stacks */
+.oex-stack {
+  display: flex;
+}
+
+.oex-stack--col {
+  flex-direction: column;
+}
+
+.oex-stack--row {
+  flex-direction: row;
+}
+
+.oex-stack--align-center { align-items: center; }
+.oex-stack--align-start { align-items: flex-start; }
+.oex-stack--align-stretch { align-items: stretch; }
+
+.oex-stack--justify-center { justify-content: center; }
+.oex-stack--justify-between { justify-content: space-between; }
+.oex-stack--justify-start { justify-content: flex-start; }
+
+.oex-stack--gap-xs { gap: var(--spacing-xs); }
+.oex-stack--gap-sm { gap: var(--spacing-sm); }
+.oex-stack--gap-md { gap: var(--spacing-md); }
+.oex-stack--gap-lg { gap: var(--spacing-lg); }
+.oex-stack--gap-xl { gap: var(--spacing-xl); }
+
+.oex-stack--wrap { flex-wrap: wrap; }
